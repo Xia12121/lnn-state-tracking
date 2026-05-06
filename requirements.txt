@@ -1,0 +1,14 @@
+torch>=2.1
+numpy
+scipy
+einops
+pyyaml
+matplotlib
+seaborn
+pandas
+tqdm
+ncps
+wandb
+# Optional, may fail to install on non-CUDA / Windows; the project ships
+# with a pure-PyTorch fallback in src/models/mamba_minimal.py
+# mamba-ssm

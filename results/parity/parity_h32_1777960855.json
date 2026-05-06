@@ -1,0 +1,101 @@
+{
+  "task": "parity",
+  "hidden": 32,
+  "epochs": 5,
+  "seeds": [
+    42
+  ],
+  "train_lengths": [
+    40
+  ],
+  "test_lengths": null,
+  "models": {
+    "CfC": {
+      "best_val_acc_mean": 0.49,
+      "best_val_acc_std": 0.0,
+      "n_params": 20930,
+      "wall_seconds_mean": 4.665956497192383,
+      "per_seed": [
+        {
+          "seed": 42,
+          "best_val_acc": 0.49,
+          "best_epoch": 0,
+          "wall_seconds": 4.665956497192383,
+          "n_params": 20930,
+          "train_acc_curve": [
+            0.5045,
+            0.51325,
+            0.5205,
+            0.5205,
+            0.5205
+          ],
+          "val_acc_curve": [
+            0.49,
+            0.48,
+            0.48,
+            0.48,
+            0.48
+          ]
+        }
+      ]
+    },
+    "LSTM": {
+      "best_val_acc_mean": 0.509,
+      "best_val_acc_std": 0.0,
+      "n_params": 4546,
+      "wall_seconds_mean": 0.5690505504608154,
+      "per_seed": [
+        {
+          "seed": 42,
+          "best_val_acc": 0.509,
+          "best_epoch": 0,
+          "wall_seconds": 0.5690505504608154,
+          "n_params": 4546,
+          "train_acc_curve": [
+            0.4935,
+            0.502,
+            0.50025,
+            0.50975,
+            0.51025
+          ],
+          "val_acc_curve": [
+            0.509,
+            0.509,
+            0.503,
+            0.499,
+            0.497
+          ]
+        }
+      ]
+    },
+    "Mamba": {
+      "best_val_acc_mean": 0.48,
+      "best_val_acc_std": 0.0,
+      "n_params": 9730,
+      "wall_seconds_mean": 3.4772424697875977,
+      "per_seed": [
+        {
+          "seed": 42,
+          "best_val_acc": 0.48,
+          "best_epoch": 0,
+          "wall_seconds": 3.4772424697875977,
+          "n_params": 9730,
+          "train_acc_curve": [
+            0.50475,
+            0.5205,
+            0.5205,
+            0.5205,
+            0.5205
+          ],
+          "val_acc_curve": [
+            0.48,
+            0.48,
+            0.48,
+            0.48,
+            0.48
+          ]
+        }
+      ]
+    }
+  }
+}

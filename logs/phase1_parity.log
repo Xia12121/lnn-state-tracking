@@ -1,0 +1,1251 @@
+
+=== LSTM | seed=42 | params=17,282 ===
+wandb: [wandb.login()] Loaded credentials for https://api.wandb.ai from /root/.netrc.
+wandb: Currently logged in as: temp-xialinhan (temp-xialinhan-university-of-oklahoma) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: WARNING Using a boolean value for 'reinit' is deprecated. Use 'return_previous' or 'finish_previous' instead.
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_063659-vzfs1omk
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run LSTM__seed42
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/vzfs1omk
+  ep  7  trL=0.0098 trA=1.000 vlL=0.0066 vlA=1.000 best=1.000
+  ep 15  trL=0.0009 trA=1.000 vlL=0.0009 vlA=1.000 best=1.000
+  ep 23  trL=0.0004 trA=1.000 vlL=0.0004 vlA=1.000 best=1.000
+  ep 31  trL=0.0002 trA=1.000 vlL=0.0002 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading data
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▄▄▄▃▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁▁▁▁▁▃██████████████████████████████
+wandb:   train/loss █████▇▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▁▂███████████████████████████████
+wandb: val/best_acc ▁▁▁▁▂███████████████████████████████
+wandb:     val/loss █████▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 5
+wandb: best_val_acc 1
+wandb:        epoch 35
+wandb:           lr 0.00058
+wandb:    train/acc 1
+wandb:   train/loss 0.00019
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 0.00019
+wandb: wall_seconds 16.10754
+wandb: 
+wandb: 🚀 View run LSTM__seed42 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/vzfs1omk
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_063659-vzfs1omk/logs
+
+=== LSTM | seed=123 | params=17,282 ===
+wandb: setting up run ywy4ql9l
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_063719-ywy4ql9l
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run LSTM__seed123
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/ywy4ql9l
+  ep  7  trL=0.0057 trA=1.000 vlL=0.0044 vlA=1.000 best=1.000
+  ep 15  trL=0.0008 trA=1.000 vlL=0.0008 vlA=1.000 best=1.000
+  ep 23  trL=0.0004 trA=1.000 vlL=0.0004 vlA=1.000 best=1.000
+  ep 31  trL=0.0002 trA=1.000 vlL=0.0002 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁▁▁▁▃██████████████████████████████
+wandb:   train/loss ████▇▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▁███████████████████████████████
+wandb: val/best_acc ▁▁▁▁███████████████████████████████
+wandb:     val/loss ████▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 4
+wandb: best_val_acc 1
+wandb:        epoch 34
+wandb:           lr 0.0006
+wandb:    train/acc 1
+wandb:   train/loss 0.00019
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 0.00019
+wandb: wall_seconds 15.29556
+wandb: 
+wandb: 🚀 View run LSTM__seed123 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/ywy4ql9l
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_063719-ywy4ql9l/logs
+
+=== LSTM | seed=456 | params=17,282 ===
+wandb: setting up run 464ol78e
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_063736-464ol78e
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run LSTM__seed456
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/464ol78e
+  ep  7  trL=0.0071 trA=1.000 vlL=0.0053 vlA=1.000 best=1.000
+  ep 15  trL=0.0009 trA=1.000 vlL=0.0009 vlA=1.000 best=1.000
+  ep 23  trL=0.0004 trA=1.000 vlL=0.0004 vlA=1.000 best=1.000
+  ep 31  trL=0.0003 trA=1.000 vlL=0.0003 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading data
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▄▄▄▃▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁▁▁▁▂▆██████████████████████████████
+wandb:   train/loss █████▄▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▁▂███████████████████████████████
+wandb: val/best_acc ▁▁▁▁▂███████████████████████████████
+wandb:     val/loss █████▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 5
+wandb: best_val_acc 1
+wandb:        epoch 35
+wandb:           lr 0.00058
+wandb:    train/acc 1
+wandb:   train/loss 0.00022
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 0.00021
+wandb: wall_seconds 15.71357
+wandb: 
+wandb: 🚀 View run LSTM__seed456 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/464ol78e
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_063736-464ol78e/logs
+
+=== CfC | seed=42 | params=41,602 ===
+wandb: setting up run miv735np
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_063753-miv735np
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run CfC__seed42
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/miv735np
+  ep  7  trL=0.0002 trA=1.000 vlL=0.0002 vlA=1.000 best=1.000
+  ep 15  trL=0.0001 trA=1.000 vlL=0.0001 vlA=1.000 best=1.000
+  ep 23  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+  ep 31  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading history steps 27-31, summary, console lines 3-3
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▆▆▆▆▆▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▆▆▆▆▅▅▅▄▄▄▄▃▃▂▂▂▁▁
+wandb:    train/acc ▁▇██████████████████████████████
+wandb:   train/loss █▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁███████████████████████████████
+wandb: val/best_acc ▁███████████████████████████████
+wandb:     val/loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 1
+wandb: best_val_acc 1
+wandb:        epoch 31
+wandb:           lr 0.00065
+wandb:    train/acc 1
+wandb:   train/loss 2e-05
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 2e-05
+wandb: wall_seconds 106.21905
+wandb: 
+wandb: 🚀 View run CfC__seed42 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/miv735np
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_063753-miv735np/logs
+
+=== CfC | seed=123 | params=41,602 ===
+wandb: setting up run yhadh9xr
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_063941-yhadh9xr
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run CfC__seed123
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/yhadh9xr
+  ep  7  trL=0.0002 trA=1.000 vlL=0.0002 vlA=1.000 best=1.000
+  ep 15  trL=0.0001 trA=1.000 vlL=0.0001 vlA=1.000 best=1.000
+  ep 23  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+  ep 31  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading history steps 28-31, summary, console lines 3-3
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▆▆▆▆▆▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▆▆▆▆▅▅▅▄▄▄▄▃▃▂▂▂▁▁
+wandb:    train/acc ▁███████████████████████████████
+wandb:   train/loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁███████████████████████████████
+wandb: val/best_acc ▁███████████████████████████████
+wandb:     val/loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 1
+wandb: best_val_acc 1
+wandb:        epoch 31
+wandb:           lr 0.00065
+wandb:    train/acc 1
+wandb:   train/loss 2e-05
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 1e-05
+wandb: wall_seconds 102.2602
+wandb: 
+wandb: 🚀 View run CfC__seed123 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/yhadh9xr
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_063941-yhadh9xr/logs
+
+=== CfC | seed=456 | params=41,602 ===
+wandb: setting up run e2aikp4w
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_064126-e2aikp4w
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run CfC__seed456
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/e2aikp4w
+  ep  7  trL=0.0003 trA=1.000 vlL=0.0002 vlA=1.000 best=1.000
+  ep 15  trL=0.0001 trA=1.000 vlL=0.0001 vlA=1.000 best=1.000
+  ep 23  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading history steps 28-30, summary
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇███
+wandb:           lr ███████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▂▂▁▁
+wandb:    train/acc ▁██████████████████████████████
+wandb:   train/loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: val/best_acc ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     val/loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 0
+wandb: best_val_acc 1
+wandb:        epoch 30
+wandb:           lr 0.00067
+wandb:    train/acc 1
+wandb:   train/loss 2e-05
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 2e-05
+wandb: wall_seconds 98.39452
+wandb: 
+wandb: 🚀 View run CfC__seed456 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/e2aikp4w
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_064126-e2aikp4w/logs
+
+=== LTC | seed=42 | params=21,252 ===
+wandb: setting up run g9i4dw0c
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_064306-g9i4dw0c
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run LTC__seed42
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/g9i4dw0c
+  ep  7  trL=0.6520 trA=0.536 vlL=0.6491 vlA=0.542 best=0.542
+  ep 15  trL=0.0005 trA=1.000 vlL=0.0005 vlA=1.000 best=1.000
+  ep 23  trL=0.0001 trA=1.000 vlL=0.0001 vlA=1.000 best=1.000
+  ep 31  trL=0.0001 trA=1.000 vlL=0.0001 vlA=1.000 best=1.000
+  ep 39  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading wandb-summary.json; uploading config.yaml; uploading output.log
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇██
+wandb:           lr ██████████▇▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▄▄▄▄▄▃▃▃▃▂▂▂▂▁
+wandb:    train/acc ▁▁▁▁▁▁▁▁▂▂▂▆████████████████████████████
+wandb:   train/loss ████████▇▇▇▄▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▁▁▁▁▂▂▂▂█████████████████████████████
+wandb: val/best_acc ▁▁▁▁▁▁▁▁▂▂▂█████████████████████████████
+wandb:     val/loss ████████▇▇▇▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 11
+wandb: best_val_acc 1
+wandb:        epoch 41
+wandb:           lr 0.00046
+wandb:    train/acc 1
+wandb:   train/loss 4e-05
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 4e-05
+wandb: wall_seconds 519.1293
+wandb: 
+wandb: 🚀 View run LTC__seed42 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/g9i4dw0c
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_064306-g9i4dw0c/logs
+
+=== LTC | seed=123 | params=21,252 ===
+wandb: setting up run xpr1jr27
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_065147-xpr1jr27
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run LTC__seed123
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/xpr1jr27
+  ep  7  trL=0.6696 trA=0.524 vlL=0.6628 vlA=0.537 best=0.537
+  ep 15  trL=0.5762 trA=0.627 vlL=0.4600 vlA=0.848 best=0.848
+  ep 23  trL=0.0002 trA=1.000 vlL=0.0002 vlA=1.000 best=1.000
+  ep 31  trL=0.0001 trA=1.000 vlL=0.0001 vlA=1.000 best=1.000
+  ep 39  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇███
+wandb:           lr █████████▇▇▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▃▂▂▂▂▁▁
+wandb:    train/acc ▁▁▁▁▁▁▁▁▁▁▁▂▂▃██████████████████████████
+wandb:   train/loss ███████████▇▇▇▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▁▁▁▁▁▁▁▁▂▂▆██████████████████████████
+wandb: val/best_acc ▁▁▁▁▁▁▁▁▁▁▁▂▂▆██████████████████████████
+wandb:     val/loss ███████████▇▇▆▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 16
+wandb: best_val_acc 1
+wandb:        epoch 46
+wandb:           lr 0.00036
+wandb:    train/acc 1
+wandb:   train/loss 4e-05
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 4e-05
+wandb: wall_seconds 568.12012
+wandb: 
+wandb: 🚀 View run LTC__seed123 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/xpr1jr27
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_065147-xpr1jr27/logs
+
+=== LTC | seed=456 | params=21,252 ===
+wandb: setting up run 1lwmz1qw
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_070122-1lwmz1qw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run LTC__seed456
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/1lwmz1qw
+  ep  7  trL=0.6644 trA=0.525 vlL=0.6612 vlA=0.525 best=0.526
+  ep 15  trL=0.0005 trA=1.000 vlL=0.0004 vlA=1.000 best=1.000
+  ep 23  trL=0.0001 trA=1.000 vlL=0.0001 vlA=1.000 best=1.000
+  ep 31  trL=0.0001 trA=1.000 vlL=0.0001 vlA=1.000 best=1.000
+  ep 39  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇▇██
+wandb:           lr █████████▇▇▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▅▄▄▄▄▃▃▃▃▂▂▂▂▁
+wandb:    train/acc ▁▁▁▁▁▁▁▁▁▁▅█████████████████████████████
+wandb:   train/loss ██████████▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▁▁▁▁▁▁▂██████████████████████████████
+wandb: val/best_acc ▁▁▁▁▁▁▁▁▁▁██████████████████████████████
+wandb:     val/loss ██████████▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 10
+wandb: best_val_acc 1
+wandb:        epoch 40
+wandb:           lr 0.00048
+wandb:    train/acc 1
+wandb:   train/loss 4e-05
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 3e-05
+wandb: wall_seconds 502.74418
+wandb: 
+wandb: 🚀 View run LTC__seed456 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/1lwmz1qw
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_070122-1lwmz1qw/logs
+
+=== GRU | seed=42 | params=12,994 ===
+wandb: setting up run xq3qjoim
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_070947-xq3qjoim
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run GRU__seed42
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/xq3qjoim
+  ep  7  trL=0.0055 trA=1.000 vlL=0.0044 vlA=1.000 best=1.000
+  ep 15  trL=0.0008 trA=1.000 vlL=0.0008 vlA=1.000 best=1.000
+  ep 23  trL=0.0004 trA=1.000 vlL=0.0003 vlA=1.000 best=1.000
+  ep 31  trL=0.0002 trA=1.000 vlL=0.0002 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▄▄▄▃▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁▁▁▁▃███████████████████████████████
+wandb:   train/loss ████▇▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▂████████████████████████████████
+wandb: val/best_acc ▁▁▁▂████████████████████████████████
+wandb:     val/loss ████▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 5
+wandb: best_val_acc 1
+wandb:        epoch 35
+wandb:           lr 0.00058
+wandb:    train/acc 1
+wandb:   train/loss 0.00016
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 0.00016
+wandb: wall_seconds 12.13812
+wandb: 
+wandb: 🚀 View run GRU__seed42 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/xq3qjoim
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_070947-xq3qjoim/logs
+
+=== GRU | seed=123 | params=12,994 ===
+wandb: setting up run y9qmjkas
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_071001-y9qmjkas
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run GRU__seed123
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/y9qmjkas
+  ep  7  trL=0.0053 trA=1.000 vlL=0.0041 vlA=1.000 best=1.000
+  ep 15  trL=0.0008 trA=1.000 vlL=0.0007 vlA=1.000 best=1.000
+  ep 23  trL=0.0003 trA=1.000 vlL=0.0003 vlA=1.000 best=1.000
+  ep 31  trL=0.0002 trA=1.000 vlL=0.0002 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading history steps 0-35, summary, console lines 0-3
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▄▄▄▃▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁▁▁▁▂▇██████████████████████████████
+wandb:   train/loss █████▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▁▂███████████████████████████████
+wandb: val/best_acc ▁▁▁▁▂███████████████████████████████
+wandb:     val/loss ████▇▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 5
+wandb: best_val_acc 1
+wandb:        epoch 35
+wandb:           lr 0.00058
+wandb:    train/acc 1
+wandb:   train/loss 0.00016
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 0.00015
+wandb: wall_seconds 14.04014
+wandb: 
+wandb: 🚀 View run GRU__seed123 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/y9qmjkas
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_071001-y9qmjkas/logs
+
+=== GRU | seed=456 | params=12,994 ===
+wandb: setting up run uuijjdjf
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_071016-uuijjdjf
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run GRU__seed456
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/uuijjdjf
+  ep  7  trL=0.0056 trA=1.000 vlL=0.0043 vlA=1.000 best=1.000
+  ep 15  trL=0.0008 trA=1.000 vlL=0.0008 vlA=1.000 best=1.000
+  ep 23  trL=0.0004 trA=1.000 vlL=0.0003 vlA=1.000 best=1.000
+  ep 31  trL=0.0002 trA=1.000 vlL=0.0002 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading history steps 0-35, summary, console lines 0-3
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▄▄▄▃▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁▁▁▁▂▆██████████████████████████████
+wandb:   train/loss █████▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▁▂███████████████████████████████
+wandb: val/best_acc ▁▁▁▁▂███████████████████████████████
+wandb:     val/loss ████▇▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 5
+wandb: best_val_acc 1
+wandb:        epoch 35
+wandb:           lr 0.00058
+wandb:    train/acc 1
+wandb:   train/loss 0.00017
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 0.00017
+wandb: wall_seconds 14.02364
+wandb: 
+wandb: 🚀 View run GRU__seed456 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/uuijjdjf
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_071016-uuijjdjf/logs
+
+=== Mamba | seed=42 | params=32,258 ===
+wandb: setting up run 5v9xlb7z
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_071032-5v9xlb7z
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run Mamba__seed42
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/5v9xlb7z
+  ep  7  trL=0.6631 trA=0.526 vlL=0.6610 vlA=0.509 best=0.539
+  ep 15  trL=0.6561 trA=0.540 vlL=0.6579 vlA=0.530 best=0.549
+  ep 23  trL=0.6537 trA=0.547 vlL=0.6515 vlA=0.550 best=0.560
+  ep 31  trL=0.6520 trA=0.547 vlL=0.6466 vlA=0.566 best=0.567
+  ep 39  trL=0.6516 trA=0.551 vlL=0.6472 vlA=0.556 best=0.567
+  ep 47  trL=0.6458 trA=0.549 vlL=0.6455 vlA=0.534 best=0.567
+  ep 55  trL=0.6415 trA=0.543 vlL=0.6400 vlA=0.540 best=0.567
+wandb: updating run metadata
+wandb: uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▁▁▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▆▇▇████
+wandb:           lr ████████▇▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▄▃▃▂▂▂▂▂▂▁▁▁▁
+wandb:    train/acc ▁▁▃▃▂▄▄▅▅▆▆▆▇▆█▇▇▇▇█▇██▇█▇████▇▇▇█▇▇█▇▇▇
+wandb:   train/loss █▇▆▅▆▄▄▄▄▅▃▄▃▄▃▃▃▃▃▃▃▂▂▃▂▃▂▃▂▂▂▂▂▂▂▂▁▁▁▁
+wandb:      val/acc ▃▄▁▅▃▂▃▆▃▄▅▇▄▆▆▇▆▅▆██▅▇▆█▆▇▇▄▅▅▆▆▅▆▄▆▅▆█
+wandb: val/best_acc ▁▄▄▄▄▄▆▆▆▆▆▆▇▇▇▇▇▇██████████████████████
+wandb:     val/loss ▇▇█▆▅▄▄▄▃▃▃▃▄▇▄▃▃▃▃▅▂▃▂▃▂▂▂▂▃▂▂▂▂▂▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 29
+wandb: best_val_acc 0.56693
+wandb:        epoch 59
+wandb:           lr 0.00015
+wandb:    train/acc 0.55022
+wandb:   train/loss 0.63949
+wandb:      val/acc 0.56602
+wandb: val/best_acc 0.56693
+wandb:     val/loss 0.63899
+wandb: wall_seconds 257.61297
+wandb: 
+wandb: 🚀 View run Mamba__seed42 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/5v9xlb7z
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_071032-5v9xlb7z/logs
+
+=== Mamba | seed=123 | params=32,258 ===
+wandb: setting up run 8zc8i8ho
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_071452-8zc8i8ho
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run Mamba__seed123
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/8zc8i8ho
+  ep  7  trL=0.6624 trA=0.521 vlL=0.6592 vlA=0.549 best=0.549
+  ep 15  trL=0.6545 trA=0.544 vlL=0.6611 vlA=0.536 best=0.552
+  ep 23  trL=0.6543 trA=0.542 vlL=0.6526 vlA=0.535 best=0.563
+  ep 31  trL=0.6507 trA=0.548 vlL=0.6534 vlA=0.536 best=0.564
+  ep 39  trL=0.6460 trA=0.544 vlL=0.6447 vlA=0.572 best=0.572
+  ep 47  trL=0.6454 trA=0.545 vlL=0.6401 vlA=0.520 best=0.572
+  ep 55  trL=0.6376 trA=0.539 vlL=0.6358 vlA=0.535 best=0.572
+  ep 63  trL=0.6358 trA=0.539 vlL=0.6326 vlA=0.545 best=0.572
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▂▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▆▆▆▇▇▇▇▇▇▇▇██
+wandb:           lr █████████▇▇▇▇▇▆▅▅▅▅▅▅▄▄▄▄▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁
+wandb:    train/acc ▁▂▃▃▂▃▄▄▄▅▇▆▅▆▇▇▇▇▇▇█▇████▇▇▇▇▆▇▇▇▆▆▆▆▅▅
+wandb:   train/loss █▅▅▅▄▄▄▄▄▄▇▄▄▄▄▄▄▃▃▄▃▃▃▃▃▃▂▂▃▂▂▂▂▁▂▁▁▁▁▁
+wandb:      val/acc ▁▁▅▂▃▆▄▄▄▆▄▃▄▄▄▇▄▃▄▄█▅▆▄▃▄▄▂▂▅▄▄▃▂▅▅▄▅▆▆
+wandb: val/best_acc ▁▁▂▂▄▄▄▄▅▅▅▅▆▆▆▆▇▇▇▇▇███████████████████
+wandb:     val/loss █▆▆▆▆▄▄▅▄▅▄▅▃▆▃▄▄▄▄▄▄▄▃▃▂▂▂▂▂▂▂▂▂▂▂▄▁▁▂▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 39
+wandb: best_val_acc 0.57211
+wandb:        epoch 69
+wandb:           lr 4e-05
+wandb:    train/acc 0.53302
+wandb:   train/loss 0.63144
+wandb:      val/acc 0.55202
+wandb: val/best_acc 0.57211
+wandb:     val/loss 0.63083
+wandb: wall_seconds 300.66594
+wandb: 
+wandb: 🚀 View run Mamba__seed123 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/8zc8i8ho
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_071452-8zc8i8ho/logs
+
+=== Mamba | seed=456 | params=32,258 ===
+wandb: setting up run vsy7m7bu
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_071954-vsy7m7bu
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run Mamba__seed456
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/vsy7m7bu
+  ep  7  trL=0.6624 trA=0.515 vlL=0.6652 vlA=0.531 best=0.532
+  ep 15  trL=0.6552 trA=0.541 vlL=0.6549 vlA=0.554 best=0.554
+  ep 23  trL=0.6555 trA=0.544 vlL=0.6515 vlA=0.547 best=0.554
+  ep 31  trL=0.6552 trA=0.546 vlL=0.6465 vlA=0.528 best=0.564
+  ep 39  trL=0.6509 trA=0.544 vlL=0.6460 vlA=0.554 best=0.564
+  ep 47  trL=0.6424 trA=0.539 vlL=0.6398 vlA=0.547 best=0.564
+  ep 55  trL=0.6375 trA=0.539 vlL=0.6359 vlA=0.555 best=0.564
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇███
+wandb:           lr ██████████▇▇▇▇▇▇▇▇▆▆▆▆▅▅▅▅▅▄▄▄▃▃▃▃▂▂▂▂▁▁
+wandb:    train/acc ▁▁▃▃▃▂▃▄▄▅▇█▇▇▇█▇▇▇██▇█▇▇██▇▇██▇█▇▆▇▆▆▇▆
+wandb:   train/loss █▇▆▅▅▅▄▅▄▄▅▄▄▃▃▃▄▃▄▃▃▂▃▂▃▃▂▃▂▃▂▂▂▂▂▂▁▂▁▁
+wandb:      val/acc ▂▃▃▂▁▂▅▆▅▆▅▆▃▁▆▄▄█▆▇▄▄▅▆▅▇▄▅▄▆█▄▆▇▅▅▆▆▄▅
+wandb: val/best_acc ▁▃▃▄▄▆▆▆▆▆▇▇▇▇▇▇▇▇▇█████████████████████
+wandb:     val/loss █▇▆▅▅▅▅▅▅▆▃▄▄▄▆▃▄▃▃▃▄▂▂▄▂▄▃▂▃▂▂▂▂▁▃▂▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 26
+wandb: best_val_acc 0.56363
+wandb:        epoch 56
+wandb:           lr 0.00019
+wandb:    train/acc 0.54001
+wandb:   train/loss 0.63668
+wandb:      val/acc 0.53744
+wandb: val/best_acc 0.56363
+wandb:     val/loss 0.63482
+wandb: wall_seconds 245.0348
+wandb: 
+wandb: 🚀 View run Mamba__seed456 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/vsy7m7bu
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_071954-vsy7m7bu/logs
+
+=== Mamba-neg | seed=42 | params=32,258 ===
+wandb: setting up run 2cuziq90
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_072401-2cuziq90
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run Mamba-neg__seed42
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/2cuziq90
+  ep  7  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+  ep 15  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+  ep 23  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+  ep 31  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading history steps 31-33, summary
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▄▄▄▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁▁▁▃██████████████████████████████
+wandb:   train/loss ███▆▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁███████████████████████████████
+wandb: val/best_acc ▁▁▁███████████████████████████████
+wandb:     val/loss ███▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 3
+wandb: best_val_acc 1
+wandb:        epoch 33
+wandb:           lr 0.00062
+wandb:    train/acc 1
+wandb:   train/loss 0.0
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 0.0
+wandb: wall_seconds 145.81626
+wandb: 
+wandb: 🚀 View run Mamba-neg__seed42 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/2cuziq90
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_072401-2cuziq90/logs
+
+=== Mamba-neg | seed=123 | params=32,258 ===
+wandb: setting up run tfv46tvz
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_072628-tfv46tvz
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run Mamba-neg__seed123
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/tfv46tvz
+  ep  7  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+  ep 15  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+  ep 23  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+  ep 31  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading history steps 28-31, summary, console lines 3-3
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▆▆▆▆▆▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▆▆▆▆▅▅▅▄▄▄▄▃▃▂▂▂▁▁
+wandb:    train/acc ▁▂██████████████████████████████
+wandb:   train/loss ▅█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁███████████████████████████████
+wandb: val/best_acc ▁███████████████████████████████
+wandb:     val/loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 1
+wandb: best_val_acc 1
+wandb:        epoch 31
+wandb:           lr 0.00065
+wandb:    train/acc 1
+wandb:   train/loss 0.0
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 0.0
+wandb: wall_seconds 137.4744
+wandb: 
+wandb: 🚀 View run Mamba-neg__seed123 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/tfv46tvz
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_072628-tfv46tvz/logs
+
+=== Mamba-neg | seed=456 | params=32,258 ===
+wandb: setting up run wxdjrccp
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_072848-wxdjrccp
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run Mamba-neg__seed456
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/wxdjrccp
+  ep  7  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+  ep 15  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+  ep 23  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+  ep 31  trL=0.0000 trA=1.000 vlL=0.0000 vlA=1.000 best=1.000
+wandb: updating run metadata
+wandb: uploading history steps 31-32, summary
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁▁███████████████████████████████
+wandb:   train/loss ██▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁████████████████████████████████
+wandb: val/best_acc ▁████████████████████████████████
+wandb:     val/loss █▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 2
+wandb: best_val_acc 1
+wandb:        epoch 32
+wandb:           lr 0.00064
+wandb:    train/acc 1
+wandb:   train/loss 0.0
+wandb:      val/acc 1
+wandb: val/best_acc 1
+wandb:     val/loss 0.0
+wandb: wall_seconds 142.65523
+wandb: 
+wandb: 🚀 View run Mamba-neg__seed456 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/wxdjrccp
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_072848-wxdjrccp/logs
+
+=== S4D | seed=42 | params=12,802 ===
+wandb: setting up run mp77ebqa
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_073112-mp77ebqa
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run S4D__seed42
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/mp77ebqa
+  ep  7  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.512
+  ep 15  trL=0.6929 trA=0.511 vlL=0.6929 vlA=0.511 best=0.512
+  ep 23  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.512
+  ep 31  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.512
+wandb: updating run metadata
+wandb: uploading history steps 31-32, summary
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁█▆█▄▇▆█▅█▇████▆█████████████████
+wandb:   train/loss █▂▁▁▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▂▁█▂▂▂▂▂▂▂▂▂▆▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂
+wandb: val/best_acc ▁▁███████████████████████████████
+wandb:     val/loss ▁▃▃▁█▁▃▂▂▁▁▂▃▁▁▂▁▁▂▃▂▁▂▂▂▂▁▁▁▁▁▁▂
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 2
+wandb: best_val_acc 0.51204
+wandb:        epoch 32
+wandb:           lr 0.00064
+wandb:    train/acc 0.51203
+wandb:   train/loss 0.69285
+wandb:      val/acc 0.51103
+wandb: val/best_acc 0.51204
+wandb:     val/loss 0.69292
+wandb: wall_seconds 81.81427
+wandb: 
+wandb: 🚀 View run S4D__seed42 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/mp77ebqa
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_073112-mp77ebqa/logs
+
+=== S4D | seed=123 | params=12,802 ===
+wandb: setting up run 1mbqnhzq
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_073236-1mbqnhzq
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run S4D__seed123
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/1mbqnhzq
+  ep  7  trL=0.6929 trA=0.512 vlL=0.6928 vlA=0.514 best=0.514
+  ep 15  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.514 best=0.514
+  ep 23  trL=0.6929 trA=0.512 vlL=0.6928 vlA=0.514 best=0.514
+wandb: updating run metadata
+wandb: uploading history steps 25-30, summary
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇███
+wandb:           lr ███████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▂▂▁▁
+wandb:    train/acc ▁▃▇▆▇▅▆▇▅▇▇▇▇▅▇▇▇▇▇█▇▇▇▇▇▇▇▇▇▇▇
+wandb:   train/loss █▅▃▃▂▃▂▂▂▁▂▂▁▂▃▂▂▂▂▂▁▂▂▁▁▁▁▁▁▁▁
+wandb:      val/acc ██████████████▁███████████████▁
+wandb: val/best_acc ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     val/loss █▃▂▁▁▂▂▁▂▂▂▂▁▁▃▂▂▂▂▁▂▁▁▁▁▂▁▁▁▂▂
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 0
+wandb: best_val_acc 0.51389
+wandb:        epoch 30
+wandb:           lr 0.00067
+wandb:    train/acc 0.51222
+wandb:   train/loss 0.69285
+wandb:      val/acc 0.51387
+wandb: val/best_acc 0.51389
+wandb:     val/loss 0.69284
+wandb: wall_seconds 76.42488
+wandb: 
+wandb: 🚀 View run S4D__seed123 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/1mbqnhzq
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_073236-1mbqnhzq/logs
+
+=== S4D | seed=456 | params=12,802 ===
+wandb: setting up run qw200kx9
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_073354-qw200kx9
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run S4D__seed456
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/qw200kx9
+  ep  7  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.512
+  ep 15  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.512
+  ep 23  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.512
+  ep 31  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.512
+  ep 39  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.512
+  ep 47  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.512
+  ep 55  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.512
+wandb: updating run metadata
+wandb: uploading history steps 53-56, summary, console lines 6-6
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▇▇▇▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▅▄▄▄▄▄▃▃▃▂▂▂▂▂▁▁▁
+wandb:    train/acc ▁▂▇▇▄██▆▆▇██████████████████████████████
+wandb:   train/loss █▄▂▂▃▁▂▂▂▁▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁███████████████████████████████████████
+wandb: val/best_acc ▁▁██████████████████████████████████████
+wandb:     val/loss █▇▁▁▂▂▂▁▅▄▄▂▁▃▂▁▁▃▃▂▁▂▂▁▁▂▁▁▂▁▁▂▁▂▁▁▁▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 26
+wandb: best_val_acc 0.51218
+wandb:        epoch 56
+wandb:           lr 0.00019
+wandb:    train/acc 0.51294
+wandb:   train/loss 0.69279
+wandb:      val/acc 0.51178
+wandb: val/best_acc 0.51218
+wandb:     val/loss 0.69286
+wandb: wall_seconds 147.85337
+wandb: 
+wandb: 🚀 View run S4D__seed456 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/qw200kx9
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_073354-qw200kx9/logs
+
+=== S4D-real | seed=42 | params=11,778 ===
+wandb: setting up run w9nrtqqw
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_073623-w9nrtqqw
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run S4D-real__seed42
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/w9nrtqqw
+  ep  7  trL=0.6929 trA=0.512 vlL=0.6930 vlA=0.511 best=0.511
+  ep 15  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.511
+  ep 23  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.511
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇███
+wandb:           lr ███████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▂▂▁▁
+wandb:    train/acc ▁█▇█▄▇▇█▆█▇████████████████████
+wandb:   train/loss █▁▁▁▂▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: val/best_acc ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     val/loss ▁▃▃▁█▁▄▃▁▂▁▁▂▁▁▁▁▂▁▂▃▁▂▁▁▂▁▁▁▁▂
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 0
+wandb: best_val_acc 0.51103
+wandb:        epoch 30
+wandb:           lr 0.00067
+wandb:    train/acc 0.51201
+wandb:   train/loss 0.69287
+wandb:      val/acc 0.51103
+wandb: val/best_acc 0.51103
+wandb:     val/loss 0.69293
+wandb: wall_seconds 77.56156
+wandb: 
+wandb: 🚀 View run S4D-real__seed42 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/w9nrtqqw
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_073623-w9nrtqqw/logs
+
+=== S4D-real | seed=123 | params=11,778 ===
+wandb: setting up run 935vz1b2
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_073742-935vz1b2
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run S4D-real__seed123
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/935vz1b2
+  ep  7  trL=0.6929 trA=0.512 vlL=0.6928 vlA=0.514 best=0.514
+  ep 15  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.514 best=0.514
+  ep 23  trL=0.6929 trA=0.512 vlL=0.6928 vlA=0.514 best=0.514
+wandb: updating run metadata
+wandb: uploading history steps 28-30, summary
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇███
+wandb:           lr ███████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▂▂▁▁
+wandb:    train/acc ▁▃██▇▆██▆████▇▇████████████████
+wandb:   train/loss █▅▃▃▂▂▁▂▂▁▂▂▁▂▂▂▂▁▂▂▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: val/best_acc ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     val/loss █▃▂▁▁▂▂▁▂▂▂▂▁▂▃▂▁▂▁▁▂▁▁▁▁▂▁▁▁▁▂
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 0
+wandb: best_val_acc 0.51389
+wandb:        epoch 30
+wandb:           lr 0.00067
+wandb:    train/acc 0.51222
+wandb:   train/loss 0.69286
+wandb:      val/acc 0.51389
+wandb: val/best_acc 0.51389
+wandb:     val/loss 0.69282
+wandb: wall_seconds 84.65681
+wandb: 
+wandb: 🚀 View run S4D-real__seed123 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/935vz1b2
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_073742-935vz1b2/logs
+
+=== S4D-real | seed=456 | params=11,778 ===
+wandb: setting up run qz6zjd17
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_073909-qz6zjd17
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run S4D-real__seed456
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/qz6zjd17
+  ep  7  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.512
+  ep 15  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.512
+  ep 23  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.512
+  ep 31  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.512
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁▂▇▇▄███▇▆▇████████████████▆█████
+wandb:   train/loss █▃▂▂▃▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁█▁█████████████████████████████
+wandb: val/best_acc ▁▁███████████████████████████████
+wandb:     val/loss ▆▅▂█▂▁▁▁▂▁▂▁▁▃▂▁▂▁▁▂▂▄▁▁▁▁▂▂▁▁▂▂▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 2
+wandb: best_val_acc 0.51186
+wandb:        epoch 32
+wandb:           lr 0.00064
+wandb:    train/acc 0.51287
+wandb:   train/loss 0.69283
+wandb:      val/acc 0.51186
+wandb: val/best_acc 0.51186
+wandb:     val/loss 0.69289
+wandb: wall_seconds 84.91495
+wandb: 
+wandb: 🚀 View run S4D-real__seed456 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/qz6zjd17
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_073909-qz6zjd17/logs
+
+=== LinearRNN | seed=42 | params=8,642 ===
+wandb: setting up run grpl3csk
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_074035-grpl3csk
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run LinearRNN__seed42
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/grpl3csk
+  ep  7  trL=0.6930 trA=0.512 vlL=0.6930 vlA=0.511 best=0.522
+  ep 15  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.523
+  ep 23  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.523
+  ep 31  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.523
+  ep 39  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.523
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▁▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇▇▇██
+wandb:           lr ██████████▇▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▃▂▂▂▂▁▁
+wandb:    train/acc ▁▇▇▇█████▇██████████████▇███████████████
+wandb:   train/loss █▁▂▂▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▅▅▅█▅▅▅▅▅▅▅█▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅▅
+wandb: val/best_acc ▁▅▅▅████████████████████████████████████
+wandb:     val/loss ▃▂▆▅▇▁▃▃▁▂▃▂█▁▁▁▁▁▁▁▂▁▁▁▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 12
+wandb: best_val_acc 0.52324
+wandb:        epoch 42
+wandb:           lr 0.00044
+wandb:    train/acc 0.51201
+wandb:   train/loss 0.69287
+wandb:      val/acc 0.51103
+wandb: val/best_acc 0.52324
+wandb:     val/loss 0.6929
+wandb: wall_seconds 75.34412
+wandb: 
+wandb: 🚀 View run LinearRNN__seed42 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/grpl3csk
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_074035-grpl3csk/logs
+
+=== LinearRNN | seed=123 | params=8,642 ===
+wandb: setting up run xwiwv3rx
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_074153-xwiwv3rx
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run LinearRNN__seed123
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/xwiwv3rx
+  ep  7  trL=0.6931 trA=0.512 vlL=0.6928 vlA=0.514 best=0.515
+  ep 15  trL=0.6930 trA=0.512 vlL=0.6928 vlA=0.514 best=0.515
+  ep 23  trL=0.6929 trA=0.512 vlL=0.6928 vlA=0.514 best=0.515
+wandb: updating run metadata
+wandb: uploading config.yaml; uploading output.log; uploading wandb-summary.json
+wandb: uploading history steps 27-30, summary
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▇▇▇▇███
+wandb:           lr ███████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▂▂▁▁
+wandb:    train/acc ▁▆▅▇█▇█▇▇▇▆▇▇▆█▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇
+wandb:   train/loss █▂▂▂▂▂▂▂▁▁▂▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc █▇▂▁▇▆▇▇▄▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇
+wandb: val/best_acc ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:     val/loss █▁▃▅▂▃▂▁▄▁▂▁▂▁▁▂▁▂▂▂▁▁▁▁▁▂▁▂▁▁▂
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 0
+wandb: best_val_acc 0.51458
+wandb:        epoch 30
+wandb:           lr 0.00067
+wandb:    train/acc 0.51222
+wandb:   train/loss 0.69288
+wandb:      val/acc 0.51389
+wandb: val/best_acc 0.51458
+wandb:     val/loss 0.6929
+wandb: wall_seconds 51.8275
+wandb: 
+wandb: 🚀 View run LinearRNN__seed123 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/xwiwv3rx
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_074153-xwiwv3rx/logs
+
+=== LinearRNN | seed=456 | params=8,642 ===
+wandb: setting up run 5hqo8ycj
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_074246-5hqo8ycj
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run LinearRNN__seed456
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/5hqo8ycj
+  ep  7  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.512 best=0.513
+  ep 15  trL=0.6929 trA=0.513 vlL=0.6929 vlA=0.512 best=0.513
+  ep 23  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.513
+  ep 31  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.513
+wandb: updating run metadata
+wandb: uploading history steps 27-32, summary, console lines 3-3
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▂▂▂▁▁
+wandb:    train/acc ▅▁▄▃▅▄▃▇▆▇▇▇█▆███████████████████
+wandb:   train/loss █▂▂▂▂▂▂▁▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▇▇███▁▇▇█▇▁▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇
+wandb: val/best_acc ▁▁███████████████████████████████
+wandb:     val/loss ▂▂▅█▂▃▂▂▂▂▂▂▁▂▁▂▁▂▁▁▁▁▁▁▁▃▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 2
+wandb: best_val_acc 0.51285
+wandb:        epoch 32
+wandb:           lr 0.00064
+wandb:    train/acc 0.51287
+wandb:   train/loss 0.69283
+wandb:      val/acc 0.51186
+wandb: val/best_acc 0.51285
+wandb:     val/loss 0.69287
+wandb: wall_seconds 56.94559
+wandb: 
+wandb: 🚀 View run LinearRNN__seed456 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/5hqo8ycj
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_074246-5hqo8ycj/logs
+
+=== LinearRNN-neg | seed=42 | params=8,642 ===
+wandb: setting up run k1ihcxf6
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_074346-k1ihcxf6
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run LinearRNN-neg__seed42
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/k1ihcxf6
+  ep  7  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.511
+  ep 15  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.511
+  ep 23  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.511
+  ep 31  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.511 best=0.511
+wandb: updating run metadata
+wandb: uploading output.log; uploading wandb-summary.json; uploading config.yaml
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁▅▇████████████████████████████████
+wandb:   train/loss █▁▂▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁██████████████████████████████████
+wandb: val/best_acc ▁██████████████████████████████████
+wandb:     val/loss ▂▂▁▆▅▃▂▂▃▂▃▅█▃▁▁▁▁▂▁▃▃▂▁▁▅▂▄▂▅▁▁▂▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 4
+wandb: best_val_acc 0.51133
+wandb:        epoch 34
+wandb:           lr 0.0006
+wandb:    train/acc 0.51201
+wandb:   train/loss 0.69287
+wandb:      val/acc 0.51103
+wandb: val/best_acc 0.51133
+wandb:     val/loss 0.69291
+wandb: wall_seconds 56.52863
+wandb: 
+wandb: 🚀 View run LinearRNN-neg__seed42 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/k1ihcxf6
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_074346-k1ihcxf6/logs
+
+=== LinearRNN-neg | seed=123 | params=8,642 ===
+wandb: setting up run 5u6jkm4y
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_074444-5u6jkm4y
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run LinearRNN-neg__seed123
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/5u6jkm4y
+  ep  7  trL=0.6930 trA=0.512 vlL=0.6928 vlA=0.514 best=0.514
+  ep 15  trL=0.6929 trA=0.512 vlL=0.6929 vlA=0.514 best=0.514
+  ep 23  trL=0.6929 trA=0.512 vlL=0.6928 vlA=0.514 best=0.514
+  ep 31  trL=0.6929 trA=0.512 vlL=0.6928 vlA=0.514 best=0.514
+wandb: updating run metadata
+wandb: uploading history steps 27-32, summary, console lines 3-3
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▆▆▆▆▅▅▅▅▄▄▄▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁▆▇▆█████████████████████████████
+wandb:   train/loss █▃▂▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▅███████████████████████████████
+wandb: val/best_acc ▁▅███████████████████████████████
+wandb:     val/loss █▂▁▁▁▁▂▂▂▂▁▁▁▁▁▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 2
+wandb: best_val_acc 0.51389
+wandb:        epoch 32
+wandb:           lr 0.00064
+wandb:    train/acc 0.51222
+wandb:   train/loss 0.69286
+wandb:      val/acc 0.51389
+wandb: val/best_acc 0.51389
+wandb:     val/loss 0.69278
+wandb: wall_seconds 54.49747
+wandb: 
+wandb: 🚀 View run LinearRNN-neg__seed123 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/5u6jkm4y
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_074444-5u6jkm4y/logs
+
+=== LinearRNN-neg | seed=456 | params=8,642 ===
+wandb: setting up run knnvur71
+wandb: Tracking run with wandb version 0.26.1
+wandb: Run data is saved locally in /root/Project/wandb/run-20260505_074541-knnvur71
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run LinearRNN-neg__seed456
+wandb: ⭐️ View project at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: 🚀 View run at https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/knnvur71
+  ep  7  trL=0.6929 trA=0.513 vlL=0.6930 vlA=0.512 best=0.515
+  ep 15  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.515
+  ep 23  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.515
+  ep 31  trL=0.6928 trA=0.513 vlL=0.6929 vlA=0.512 best=0.515
+wandb: updating run metadata
+wandb: uploading history steps 30-35, summary, console lines 3-3
+wandb: 
+wandb: Run history:
+wandb:        epoch ▁▁▁▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▆▆▆▆▆▇▇▇▇▇███
+wandb:           lr ████████▇▇▇▇▇▇▇▆▆▆▆▆▅▅▅▅▄▄▄▃▃▃▃▂▂▂▁▁
+wandb:    train/acc ▁▆█▇███▇████████████████████████████
+wandb:   train/loss █▃▂▂▂▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:      val/acc ▁▁▁▁▁█▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: val/best_acc ▁▁▁▁▁███████████████████████████████
+wandb:     val/loss ▅▄▂█▂▄▁▃▂▁▂▂▁▁▁▁▁▁▁▁▁▁▂▁▁▂▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:   best_epoch 5
+wandb: best_val_acc 0.51458
+wandb:        epoch 35
+wandb:           lr 0.00058
+wandb:    train/acc 0.51287
+wandb:   train/loss 0.69283
+wandb:      val/acc 0.51186
+wandb: val/best_acc 0.51458
+wandb:     val/loss 0.69288
+wandb: wall_seconds 55.73088
+wandb: 
+wandb: 🚀 View run LinearRNN-neg__seed456 at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking/runs/knnvur71
+wandb: ⭐️ View project at: https://wandb.ai/temp-xialinhan-university-of-oklahoma/lnn-state-tracking
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260505_074541-knnvur71/logs
+
+Saved summary -> results/parity/parity_h64_1777963018.json
+/root/Project/src/analysis/visualize.py:128: UserWarning: Tight layout not applied. The left and right margins cannot be made large enough to accommodate all Axes decorations.
+  fig.tight_layout()
+
+Done.

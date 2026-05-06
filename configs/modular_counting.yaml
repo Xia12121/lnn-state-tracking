@@ -1,0 +1,22 @@
+task: mod3   # or mod5
+hidden: 64
+epochs: 50
+batch_size: 256
+lr: 1.0e-3
+seeds: [42, 123, 456]
+train_samples: 20000
+val_samples: 4000
+test_samples: 4000
+train_lengths: [40]
+test_lengths: [40, 80, 160, 256]
+models:
+  - CfC
+  - LTC
+  - LSTM
+  - GRU
+  - Mamba
+  - Mamba-neg
+  - S4D
+  - S4D-real
+  - LinearRNN
+  - LinearRNN-neg

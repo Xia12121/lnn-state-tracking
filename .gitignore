@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtualenvs
+venv/
+.venv/
+env/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude / AI assistant scratch
+.claude/
+
+# WandB local sync (logs are already in cloud)
+wandb/
+
+# Redundant tar of results/figures/logs (those dirs are committed directly)
+experiments_backup.tar.gz
+
+# Trained model checkpoints (we don't currently save them, but reserve)
+*.pt
+*.pth
+*.ckpt
+checkpoints/

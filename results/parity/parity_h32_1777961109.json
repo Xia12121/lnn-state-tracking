@@ -1,0 +1,39 @@
+{
+  "task": "parity",
+  "hidden": 32,
+  "epochs": 3,
+  "seeds": [
+    42
+  ],
+  "train_lengths": [
+    40
+  ],
+  "test_lengths": null,
+  "models": {
+    "CfC": {
+      "best_val_acc_mean": 0.512,
+      "best_val_acc_std": 0.0,
+      "n_params": 20930,
+      "wall_seconds_mean": 1.6013944149017334,
+      "per_seed": [
+        {
+          "seed": 42,
+          "best_val_acc": 0.512,
+          "best_epoch": 1,
+          "wall_seconds": 1.6013944149017334,
+          "n_params": 20930,
+          "train_acc_curve": [
+            0.4985,
+            0.519,
+            0.5205
+          ],
+          "val_acc_curve": [
+            0.484,
+            0.512,
+            0.508
+          ]
+        }
+      ]
+    }
+  }
+}
